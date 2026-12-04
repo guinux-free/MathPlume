@@ -3,7 +3,7 @@ MathPlume — avis des composants tiers
 MathPlume utilise les logiciels et les polices ci-dessous. Leurs licences demandent que leurs avis de droit d'auteur
 et leurs conditions accompagnent le programme : ils sont reproduits ici, sans modification.
 
-- Avalonia 12.1.6 (interface) — licence MIT
+- Avalonia 12.1.6 (interface, et le nuancier Avalonia.Controls.ColorPicker) — licence MIT
 - SkiaSharp 3.119.4 et HarfBuzzSharp (dessin et texte) — licence MIT, et les avis de Skia, HarfBuzz et de leurs composants
 - ANGLE (Avalonia.Angle.Windows.Natives, affichage) — licence BSD
 - CSharpMath 1.0.0-pre.2 (formules) — licence MIT
@@ -16,7 +16,7 @@ et leurs conditions accompagnent le programme : ils sont reproduits ici, sans mo
 - .NET 10.0.15 (compilé dans le programme) — licence MIT, et les avis de ses composants
 
 ====================================================================================================
-Avalonia 12.1.6 (interface) — licence MIT
+Avalonia 12.1.6 (interface, et le nuancier Avalonia.Controls.ColorPicker) — licence MIT
 ====================================================================================================
 
 The MIT License (MIT)
